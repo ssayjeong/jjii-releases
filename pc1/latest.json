@@ -1,8 +1,8 @@
 {
- "version": "1.9.2",
- "file": "app-1.9.2.gz",
- "sha256": "c4dc6841bf225e600e0fd12978c30faae026c78c86d1e9c6523313f04f90116c",
- "size": 21883793,
- "gzSize": 6308379,
+ "version": "1.9.3",
+ "file": "app-1.9.3.gz",
+ "sha256": "9632c43f674d65d089532006f1a5bbe2e8c0670046f742f34daddc211a16d0f5",
+ "size": 21886947,
+ "gzSize": 6309522,
  "electron": "33.4.11"
 }
